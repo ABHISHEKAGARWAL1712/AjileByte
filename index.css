@@ -1046,24 +1046,14 @@ footer {
   .section-header h2 { font-size: 2rem; }
 
   .logo span { 
-    font-size: 1.5rem; 
-    font-weight: 800;
-    line-height: 1;
+    font-size: 1.3rem; 
   }
   .logo img { 
-    width:40px;
-    height:40px;
-    object-fit: contain;
-  display: block;
+     width:45px;
+     height:45px;
 
-  /* make the white logo look clean */
-  background: #ffffff;
-  padding: 6px;
-  border-radius: 10px;
-  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
-  }
 }
-
+}
 @media (max-width: 480px) {
   .hero h1 { font-size: 2rem; }
   .stat-item h3 { font-size: 2rem; }
